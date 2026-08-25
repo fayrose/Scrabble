@@ -1,9 +1,12 @@
+
+
 # Scrabble
 Command line scrabble game written in python. 
 
 ## In order to run the game:
 Please navigate to the correct folder in your file system, and run `python scrabble.py`.
 Please ensure that you have `python` in your `PATH`, and that it refers to Python 3.5. This file will not run in Python 2.7.
+Please ensure that a file named `dic.txt` is present in that folder, since the game uses it to validate words.
 
 ## How to play:
 
